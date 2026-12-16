@@ -94,6 +94,17 @@
       "status": "indent",
       "fasilitas": "",
       "foto": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/images/1775399251343_kawasan.jpeg"
+    },
+    {
+      "kode": "D1",
+      "blok": "D",
+      "luas": "150",
+      "harga": "2000000",
+      "harga_baru": "",
+      "badge_label": "",
+      "status": "tersedia",
+      "fasilitas": "",
+      "foto": ""
     }
   ],
   "jalan": [
