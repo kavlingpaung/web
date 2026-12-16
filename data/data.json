@@ -127,6 +127,17 @@
       "status": "tersedia",
       "fasilitas": "",
       "foto": ""
+    },
+    {
+      "kode": "D4",
+      "blok": "D",
+      "luas": "150",
+      "harga": "",
+      "harga_baru": "",
+      "badge_label": "",
+      "status": "tersedia",
+      "fasilitas": "",
+      "foto": ""
     }
   ],
   "jalan": [
