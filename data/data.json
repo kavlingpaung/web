@@ -116,6 +116,17 @@
       "status": "tersedia",
       "fasilitas": "",
       "foto": ""
+    },
+    {
+      "kode": "D2",
+      "blok": "D",
+      "luas": "150",
+      "harga": "20000000",
+      "harga_baru": "",
+      "badge_label": "",
+      "status": "tersedia",
+      "fasilitas": "",
+      "foto": ""
     }
   ],
   "jalan": [
