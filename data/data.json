@@ -219,10 +219,10 @@
   ],
   "banner": [
     {
-      "judul": "Denah Tanah Kavlingan Tahap 1",
-      "url": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/media/1775399096047_TANAH_data_akhir.png",
-      "deskripsi": "Denag tanah kavlingan pada tahap 1, sisa 1 kavling lagi",
-      "urutan": "99"
+      "judul": "Denah Tanah Kavlingan Tahap 2",
+      "url": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/media/1797757993265_brosur-1.png",
+      "deskripsi": "",
+      "urutan": "1"
     },
     {
       "judul": "Kawasan Tanah Kavlingan Tampak Bawah",
@@ -231,10 +231,16 @@
       "urutan": "3"
     },
     {
-      "judul": "Denah Tanah Kavlingan Tahap 2",
-      "url": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/media/1797757993265_brosur-1.png",
+      "judul": "Denah Tanah Kavlingan Tahap 1",
+      "url": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/media/1775399096047_TANAH_data_akhir.png",
+      "deskripsi": "Denag tanah kavlingan pada tahap 1, sisa 1 kavling lagi",
+      "urutan": "99"
+    },
+    {
+      "judul": "Denah Tanah Kiri Tahap 2",
+      "url": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/media/1797758218903_brosur-2.png",
       "deskripsi": "",
-      "urutan": "1"
+      "urutan": "99"
     }
   ],
   "video": [
