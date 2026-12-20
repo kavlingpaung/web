@@ -313,6 +313,12 @@
       "judul": "Layanan Terpercaya",
       "deskripsi": "Kami siap membantu proses pembelian dari awal hingga selesai.",
       "warna": "o"
+    },
+    {
+      "icon": "8",
+      "judul": "Berbas Banjir",
+      "deskripsi": "Lokasi Kavlingan Bebas Dari Banjir",
+      "warna": "g"
     }
   ]
 }
