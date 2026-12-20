@@ -184,10 +184,10 @@
       "foto": ""
     },
     {
-      "kode": "D8",
+      "kode": "D9",
       "blok": "D",
-      "luas": "150",
-      "harga": "20000000",
+      "luas": "255",
+      "harga": "23000000",
       "harga_baru": "",
       "badge_label": "",
       "status": "tersedia",
