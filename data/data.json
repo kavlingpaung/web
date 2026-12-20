@@ -56,8 +56,8 @@
       "blok": "B-5",
       "luas": "170",
       "harga": "25200000",
-      "harga_baru": "20000000",
-      "badge_label": "hemat",
+      "harga_baru": "",
+      "badge_label": "",
       "status": "terjual",
       "fasilitas": "",
       "foto": "https://raw.githubusercontent.com/kavlingpaung/web/main/assets/images/1775399251343_kawasan.jpeg"
